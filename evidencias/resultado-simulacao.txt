@@ -1,0 +1,6 @@
+SIMULACAO DIDATICA LOCAL - SEM REDE
+FTP (modelo de adivinhacao): 3 tentativas | 1 correspondencias | 2 rejeicoes
+Web (modelo de combinacoes): 9 tentativas | 2 correspondencias | 7 rejeicoes
+SMB (modelo de password spraying): 3 tentativas | 2 correspondencias | 1 rejeicoes
+Senhas exclusivas fora da lista: 9 tentativas | 0 correspondencias | 9 rejeicoes
+Todas as verificacoes passaram.
